@@ -16,7 +16,7 @@
 
 ## 🧑🏻‍💻 About Me
 
-Hi, I'm Satish Vujjuri, an aspiring Software Developer passionate about building practical web applications and solving problems through code. I work with Python, Flask, JavaScript, SQL, and C++, continuously learning new technologies and sharpening my DSA skills. I look forward to building impactful real-world projects and growing as a Software Developer.
+Hi, I'm Satish Vujjiri, an aspiring Software Developer passionate about building practical web applications and solving problems through code. I work with Python, Flask, JavaScript, SQL, and C++, continuously learning new technologies and sharpening my DSA skills. I look forward to building impactful real-world projects and growing as a Software Developer.
 
 ---
 
